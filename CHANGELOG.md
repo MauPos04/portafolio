@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.3 — 2026-12-22
+
+- Show Vertex AI and Bedrock in the Overview stack card, next to Azure. Both were already listed under Technologies on `/experience` (Bedrock as part of AWS).
+
 ## 0.4.2 — 2026-11-04
 
 - Remove the 3D pin hover from project cards. Tilting the card back made its text and links recede exactly when you hover to read or click them, and it was the least sober of the three effects. Cards are flat again, as in 0.3.0; the hero globe and the copy confetti stay.
