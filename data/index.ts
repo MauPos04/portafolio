@@ -255,6 +255,8 @@ export const overviewStack: Technology[] = [
   { name: "Python", icon: "python" },
   { name: "TypeScript", icon: "typescript" },
   { name: "Azure", icon: "azure" },
+  { name: "Vertex AI", icon: "vertex" },
+  { name: "Bedrock", icon: "aws" },
   { name: "React", icon: "react" },
   { name: "Next.js", icon: "nextjs" },
   { name: "RAG" },
